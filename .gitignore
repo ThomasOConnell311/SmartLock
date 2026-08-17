@@ -1,0 +1,28 @@
+# Vivado
+*.jou
+*.log
+*.wdb
+*.pb
+*.str
+
+.Xil/
+.cache/
+.gen/
+.hw/
+.ip_user_files/
+.runs/
+.sim/
+
+# ESP-IDF
+esp32/build/
+
+#Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+#OS
+.DS_Store
+Thumbs.db
